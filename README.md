@@ -1,4 +1,4 @@
-# <!-- BANNER: crie seu banner, envie a imagem para este repositório e troque "banner.png" pelo nome do arquivo. -->
+07yanx# <!-- BANNER: crie seu banner, envie a imagem para este repositório e troque "banner.png" pelo nome do arquivo. -->
 <!-- Exemplo para ativar depois: ![Banner](./banner.png) -->
 
 # Olá! Boas-vindas ao meu perfil 👋
