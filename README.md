@@ -2,12 +2,13 @@
 
 ![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,24&height=180&section=header&text=Olá,%20eu%20sou%20o%20Yan!&fontSize=40&fontColor=ffffff)
 
-### 💜 Designer e desenhista aprendendo a programar
+### 💜 Em formação para Desenvolvedor Full Stack
 
 ![Status](https://img.shields.io/badge/status-aprendendo-8A2BE2?style=for-the-badge)
-![Design](https://img.shields.io/badge/design-7C3AED?style=for-the-badge)
-![Desenho](https://img.shields.io/badge/desenho-9333EA?style=for-the-badge)
-![Edição de vídeo](https://img.shields.io/badge/edição%20de%20vídeo-6D28D9?style=for-the-badge)
+![HTML](https://img.shields.io/badge/HTML-7C3AED?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-9333EA?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-6D28D9?style=for-the-badge&logo=javascript&logoColor=white)
+![Git](https://img.shields.io/badge/Git-5B21B6?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
 
@@ -15,19 +16,20 @@
 
 ## 👋 Sobre mim
 
-Sou o Yan, estou começando no mundo da programação e usando o GitHub para guardar e mostrar minha evolução. Gosto de design, desenho e edição de vídeo, e quero juntar tudo isso com código.
+Sou o Yan, estou começando na programação com o objetivo de trabalhar como desenvolvedor full stack ou front-end. Uso o GitHub para guardar e mostrar minha evolução, projeto por projeto.
 
 ## 🎯 O que estou fazendo agora
 
 - 📚 Estudando lógica de programação e algoritmos
-- 🌐 Montando meu primeiro site de portfólio (HTML e CSS)
-- 🎨 Juntando meus desenhos e designs em um só lugar
+- 🌐 Aprendendo HTML, CSS e JavaScript
+- 🚀 Construindo meu primeiro projeto: um site de portfólio
 
-## 🛠️ O que sei fazer
+## 🗺️ Próximos passos
 
-- 🎨 Design e desenho
-- 🎬 Edição de vídeo
-- 🧠 Noções de algoritmos
+- [ ] Terminar o site de portfólio
+- [ ] Aprender JavaScript a fundo
+- [ ] Estudar React
+- [ ] Aprender back-end (Node.js) e banco de dados
 
 ## 📫 Contato
 
