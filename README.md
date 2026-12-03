@@ -18,20 +18,33 @@
 
 Sou o Yan, estou começando na programação com o objetivo de trabalhar como desenvolvedor full stack ou front-end. Uso o GitHub para guardar e mostrar minha evolução, projeto por projeto.
 
+
+## 📊 Meu progresso
+
+| Tecnologia | Nível de aprendizado | |
+|---|---|---|
+| Lógica de programação | `████████░░` | 80% |
+| HTML | `████░░░░░░` | 40% |
+| CSS | `███░░░░░░░` | 30% |
+| Git e GitHub | `███░░░░░░░` | 30% |
+| JavaScript | `█░░░░░░░░░` | 10% |
+| React | `░░░░░░░░░░` | 0% |
+| Node.js | `░░░░░░░░░░` | 0% |
+
 ## 🎯 O que estou fazendo agora
 
 - 📚 Estudando lógica de programação e algoritmos
 - 🌐 Aprendendo HTML, CSS e JavaScript
 - 🚀 Construindo meu primeiro projeto: um site de portfólio
 
-## 🗺️ Próximos passos
 
-- [ ] Terminar o site de portfólio
+## 🗺️ Próximos passos
+ [x] Criar meu perfil e meu README
+- [x] Publicar meu primeiro site
 - [ ] Aprender JavaScript a fundo
 - [ ] Estudar React
 - [ ] Aprender back-end (Node.js) e banco de dados
 
-## 📫 Contato
 
 Em breve!
 
