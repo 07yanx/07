@@ -1,41 +1,42 @@
-07yanx  # <!-- BANNER: crie seu banner, envie a imagem para este repositório e troque "banner.png" pelo nome do arquivo. -->
-<!-- Exemplo para ativar depois: ![Banner](./banner.png) -->
+<div align="center">
 
-# Olá! Boas-vindas ao meu perfil 👋
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,24&height=180&section=header&text=Olá,%20eu%20sou%20o%20Yan!&fontSize=40&fontColor=ffffff)
 
-<!-- TROQUE "Seu nome" pelo nome que você quer mostrar no perfil. -->
-Eu sou **Seu nome** e estou começando minha jornada na programação.  
-Estou estudando, praticando e construindo meus primeiros projetos aos poucos. 💜
+### 💜 Designer e desenhista aprendendo a programar
+
+![Status](https://img.shields.io/badge/status-aprendendo-8A2BE2?style=for-the-badge)
+![Design](https://img.shields.io/badge/design-7C3AED?style=for-the-badge)
+![Desenho](https://img.shields.io/badge/desenho-9333EA?style=for-the-badge)
+![Edição de vídeo](https://img.shields.io/badge/edição%20de%20vídeo-6D28D9?style=for-the-badge)
+
+</div>
 
 ---
 
-## ✨ Sobre mim
+## 👋 Sobre mim
 
-- 🌱 Estou começando na programação e aprendendo um passo de cada vez.
-- 🎨 Também gosto de desenhar e fazer design.
-- 💡 Quero usar este espaço para compartilhar meus estudos e projetos.
+Sou o Yan, estou começando no mundo da programação e usando o GitHub para guardar e mostrar minha evolução. Gosto de design, desenho e edição de vídeo, e quero juntar tudo isso com código.
 
-## 📚 Estou aprendendo
+## 🎯 O que estou fazendo agora
 
-![HTML](https://img.shields.io/badge/HTML-8B5CF6?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-A78BFA?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-6D28D9?style=flat-square&logo=javascript&logoColor=white)
-![Lógica de programação](https://img.shields.io/badge/Lógica_de_programação-4C1D95?style=flat-square)
+- 📚 Estudando lógica de programação e algoritmos
+- 🌐 Montando meu primeiro site de portfólio (HTML e CSS)
+- 🎨 Juntando meus desenhos e designs em um só lugar
 
-## 🛠️ Projetos
+## 🛠️ O que sei fazer
 
-### [projeto-psicologa](https://github.com/yansoares1025-a11y/projeto-psicologa)
+- 🎨 Design e desenho
+- 🎬 Edição de vídeo
+- 🧠 Noções de algoritmos
 
-Um dos meus projetos de estudo. Estou usando este espaço para praticar e aprender mais sobre programação.
+## 📫 Contato
 
-<!-- TROQUE o link acima se o repositório do projeto estiver em outro endereço. -->
+Em breve!
 
-## 📬 Contato
+---
 
-<!-- TROQUE o e-mail de exemplo pelo seu. Se preferir, remova esta linha e adicione outro contato. -->
-- 📧 [seu-email@exemplo.com](mailto:seu-email@exemplo.com)
+<div align="center">
 
-<!-- Você também pode adicionar links, por exemplo:
-- 💼 [LinkedIn](LINK_DO_SEU_LINKEDIN)
-- 🎨 [Portfólio de design](LINK_DO_SEU_PORTFOLIO)
--->
+![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,24&height=100&section=footer)
+
+</div>
