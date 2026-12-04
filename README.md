@@ -18,6 +18,12 @@
 
 Sou o Yan, estou começando na programação com o objetivo de trabalhar como desenvolvedor full stack ou front-end. Uso o GitHub para guardar e mostrar minha evolução, projeto por projeto.
 
+## 📊 Meu progresso
+
+<div align="center">
+  <img src="progresso.svg" alt="Meu progresso de aprendizado" width="640">
+</div>
+
 
 ## 🎯 O que estou fazendo agora
 
